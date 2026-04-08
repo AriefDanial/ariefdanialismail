@@ -1,6 +1,6 @@
 # profile
 
-# 👋 Hi, I'm Arief Danial Ismail
+# 👋Arief Danial Ismail
 
 💻 Web Developer Intern | Passionate about Frontend & Backend Development  
 🌱 Currently learning React, Laravel, and Spring Boot  
